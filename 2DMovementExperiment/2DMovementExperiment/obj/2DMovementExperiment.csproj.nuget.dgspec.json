@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/kitsune/Programação/Monogame/Projetinhos random/Movimentacao-2D/2DMovementExperiment/2DMovementExperiment/2DMovementExperiment.csproj": {}
+  },
+  "projects": {
+    "/home/kitsune/Programação/Monogame/Projetinhos random/Movimentacao-2D/2DMovementExperiment/2DMovementExperiment/2DMovementExperiment.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/kitsune/Programação/Monogame/Projetinhos random/Movimentacao-2D/2DMovementExperiment/2DMovementExperiment/2DMovementExperiment.csproj",
+        "projectName": "2DMovementExperiment",
+        "projectPath": "/home/kitsune/Programação/Monogame/Projetinhos random/Movimentacao-2D/2DMovementExperiment/2DMovementExperiment/2DMovementExperiment.csproj",
+        "packagesPath": "/home/kitsune/.nuget/packages/",
+        "outputPath": "/home/kitsune/Programação/Monogame/Projetinhos random/Movimentacao-2D/2DMovementExperiment/2DMovementExperiment/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/kitsune/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/lib64/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "MonoGame.Content.Builder.Task": {
+              "target": "Package",
+              "version": "[3.8.*, )"
+            },
+            "MonoGame.Framework.DesktopGL": {
+              "target": "Package",
+              "version": "[3.8.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/9.0.113/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
